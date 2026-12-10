@@ -21,3 +21,10 @@ Progress is stored on the current device and browser. The key is itec3505-final-
 
 ## Verification
 Question counts, unique IDs, all ten quiz numbers per chapter, answer bounds, explanations, and distinct final-question stems were checked. The JavaScript passed syntax checks. Automated interaction checks covered chapter selection, answers and explanations, filters, exam navigation, flags, saved state, grading, history, and timeout submission. A local browser preview was unavailable because the environment blocked the local preview server.
+
+## Stars and incorrect-answer review
+Use Star question to save any chapter question or exam question across sessions. Stars are available during an exam and on its results page. Existing in-exam flags still support navigation within that attempt.
+
+The Review questions tab defaults to the latest incorrect answers across chapter practice and completed exams, including unanswered exam items. Change Show to Starred for saved questions. The progress page also has direct review buttons. Exam results include Review incorrect questions for that attempt. Correcting a question during review removes it from the current incorrect list when you move on. The original completed exam score remains recorded.
+
+This update retains the same browser storage key and question IDs. Existing saved answers and exam history are loaded automatically, including older attempts. Stars and reviews save in the same browser on the same website address.
